@@ -1,0 +1,27 @@
+﻿@model ADO.crudOps.Models.Students
+
+@using (Html.BeginForm())
+{
+    <p>
+        @Html.LabelFor(m => m.studentId)
+        @Html.TextBoxFor(m => m.studentId)
+        @Html.ValidationMessageFor(m => m.studentId, "Enter the Id of Student whom ypou want to update")
+    </p>
+
+    <p>
+        @Html.LabelFor(m => m.name)
+        @Html.TextBoxFor(m => m.name)
+        @Html.ValidationMessageFor(m => m.name, "Enter Updated Name if any or Type the same")
+    </p>
+    <p>
+        @Html.LabelFor(m => m.age)
+        @Html.TextBoxFor(m => m.age)
+        @Html.ValidationMessageFor(m => m.age, "Enter Updated age if any or Type the same")
+    </p>
+    <p>
+        @Html.LabelFor(m => m.email)
+        @Html.TextBoxFor(m => m.email)
+        @Html.ValidationMessageFor(m => m.email, "Enter Updated email if any or Type the same")
+    </p>
+    <input type="submit" value="submit" />
+}

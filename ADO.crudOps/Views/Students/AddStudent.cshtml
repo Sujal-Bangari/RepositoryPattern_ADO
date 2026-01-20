@@ -1,0 +1,22 @@
+﻿@model ADO.crudOps.Models.Students
+
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m=>m.studentId)
+    <p>
+        @Html.LabelFor(m => m.name)
+        @Html.TextBoxFor(m => m.name)
+        @Html.ValidationMessageFor(m => m.studentId, "Enter a valid Name")
+    </p>
+    <p>
+        @Html.LabelFor(m => m.age)
+        @Html.TextBoxFor(m => m.age)
+        @Html.ValidationMessageFor(m => m.studentId, "Enter a valid Age")
+    </p>
+    <p>
+        @Html.LabelFor(m => m.email)
+        @Html.TextBoxFor(m => m.email)
+        @Html.ValidationMessageFor(m => m.studentId, "Enter a valid email")
+    </p>
+    <input type="submit" value="submit"/>
+}

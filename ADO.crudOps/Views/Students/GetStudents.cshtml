@@ -1,0 +1,25 @@
+﻿
+@using System.Collections.Generic
+@model IEnumerable<ADO.crudOps.Models.Students>
+
+<table>
+    <thead>
+        <tr>
+            <th>StudentId</th>
+            <th>Nmae</th>
+            <th>Age</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var i in Model)
+        {
+        <tr>
+            <td>@i.studentId</td>
+            <td>@i.name</td>
+            <td>@i.age</td>
+            <td>@i.email</td>
+        </tr>
+        }
+    </tbody>
+</table>
